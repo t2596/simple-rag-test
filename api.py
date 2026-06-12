@@ -192,6 +192,19 @@ def query_knowledge_base(req: QueryRequest):
     return result
 
 
+
+# ─── 前端静态页面 ──────────────────────────────────
+
+from fastapi.responses import HTMLResponse
+
+@app.get("/ui", include_in_schema=False)
+def ui_page():
+    ui_path = Path(__file__).parent / "ui.html"
+    if ui_path.exists():
+        return HTMLResponse(content=ui_path.read_text(encoding="utf-8"))
+    return HTMLResponse(status_code=404, content="UI not found")
+
+
 # ─── 启动入口 ────────────────────────────────────────
 
 if __name__ == "__main__":

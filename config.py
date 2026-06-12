@@ -11,8 +11,8 @@ DOCS_DIR = BASE_DIR / "docs"
 CHROMA_DIR = BASE_DIR / "chroma_db"
 
 # Embedding 模型（本地运行）
-EMBEDDING_MODEL = "BAAI/bge-large-zh-v1.5"  # 中文最强开源 embedding
-# EMBEDDING_MODEL = "BAAI/bge-small-zh-v1.5"  # 轻量版，CPU 也很快
+EMBEDDING_MODEL = "/Users/wod/Desktop/Ai-pro/simple-rag-test/model_cache/BAAI/bge-small-zh-v1.5"  # 轻量版（本地路径，通过 ModelScope 下载），CPU 也很快
+# EMBEDDING_MODEL = "/Users/wod/Desktop/Ai-pro/simple-rag-test/model_cache/BAAI/bge-small-zh-v1.5"  # 轻量版（本地路径，通过 ModelScope 下载），CPU 也很快
 
 # 文档分块参数
 CHUNK_SIZE = 500        # 每块最大字符数
